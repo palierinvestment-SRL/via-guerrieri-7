@@ -2,7 +2,7 @@
 
 > **Questa pagina non e' piu' il contenuto vivo.**
 > La scheda dell'immobile e' stata assorbita nel sito principale:
-> https://www.palieriinvestment.com/immobili/via-guerrieri-7
+> https://www.palieriinvestment.com/case-pronte/trilocale-con-terrazzo-via-guerrieri-7
 >
 > `index.html` ora e' solo un redirect (canonical + meta refresh + JS: GitHub Pages
 > non permette un 301 vero). I testi originali sono nella storia git, al commit 56b76e8,
